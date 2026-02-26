@@ -1,0 +1,8 @@
+export default function StartPage({ onStart }) {
+    return (
+        <div className="page start">
+            <h1>Platformer Mini</h1>
+            <button onClick={onStart}>Почати гру</button>
+        </div>
+    )
+}
